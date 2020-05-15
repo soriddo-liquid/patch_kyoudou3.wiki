@@ -4,6 +4,7 @@
 
 ## 現在のバージョン
 [v3.107](https://drive.google.com/drive/folders/1_MC8gNmMedtgdxrBpG2Gl6s_PEk14uQu?usp=sharing)
+
 [パッチ１](https://github.com/soriddo-liquid/patch_kyoudou3/releases)
 
 ## 参加要件
