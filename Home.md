@@ -2,7 +2,7 @@
 現在進行中の共同制作、「ヤシーユと平和のクリアボール」です。
 ![](https://github.com/soriddo-liquid/patch_kyoudou3/blob/master/bmp/Title.bmp)
 
-## 現在のバージョン
+## ダウンロード
 数字をクリックするとダウンロード可能なページに移動します。
 
 [共同制作エディタ_v3107](https://drive.google.com/drive/folders/1_MC8gNmMedtgdxrBpG2Gl6s_PEk14uQu?usp=sharing)
