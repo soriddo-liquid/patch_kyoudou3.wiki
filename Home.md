@@ -7,9 +7,7 @@
 最新のバージョンのみここでは表示します。
 数字をクリックするとダウンロード可能なページに移動します。
 
-[共同制作エディタ_v3107](https://drive.google.com/drive/folders/1_MC8gNmMedtgdxrBpG2Gl6s_PEk14uQu?usp=sharing)
-
-[v3.107_パッチ１（v3.107に上書きすることで適用）](https://github.com/soriddo-liquid/patch_kyoudou3/releases)
+[共同制作エディタ_v3108](https://drive.google.com/drive/folders/1_MC8gNmMedtgdxrBpG2Gl6s_PEk14uQu)
 
 ## 参加要件
 * アクションエディター4でステージを1つ以上作ったことがある人。（最低でも背景の設定はできる人）
