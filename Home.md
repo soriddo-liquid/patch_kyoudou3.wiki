@@ -9,7 +9,7 @@
 
 [共同制作エディタ_v3108](https://drive.google.com/drive/folders/1_MC8gNmMedtgdxrBpG2Gl6s_PEk14uQu)
 
-[v3108_パッチ1](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=239&trview=313)
+[v3108_パッチ1（共同制作エディタ_v3108に上書きして使用）](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=239&trview=313)
 
 ## 参加要件
 * アクションエディター4でステージを1つ以上作ったことがある人。（最低でも背景の設定はできる人）
