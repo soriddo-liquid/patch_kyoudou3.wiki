@@ -9,7 +9,9 @@
 
 [共同制作エディタ_v3108](https://drive.google.com/drive/folders/1_MC8gNmMedtgdxrBpG2Gl6s_PEk14uQu)
 
-[v3108_パッチ1（共同制作エディタ_v3108に上書きして使用）](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=239&trview=313)
+[v3108_パッチ2（共同制作エディタ_v3108に上書きして使用）](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=21)
+
+※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
 
 ## 参加要件
 * 現在、新たな参加者は受け付けておりません。（作者表示が出来なくなるのを防ぐため）
