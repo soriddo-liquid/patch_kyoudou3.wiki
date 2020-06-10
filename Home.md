@@ -8,8 +8,12 @@
 ## ダウンロード
 最新のバージョンのみここでは表示します。
 数字をクリックするとダウンロード可能なページに移動します。
-* [共同制作エディタ_v3111β](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=62)
+### 安定版
+* [共同制作エディタ_v3109](https://drive.google.com/file/d/1PxNolMx1g3K13pjHFDKk4tQzZyP6XzDZ/view?usp=sharing)
 
+### 最新版（パッチ導入が必須です）
+* [共同制作エディタ_v3111β](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=62)
+* [v3111β_パッチ１](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=79)
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
 
