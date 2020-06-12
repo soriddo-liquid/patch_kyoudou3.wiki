@@ -14,6 +14,7 @@
 ### 最新版（パッチ導入が必須です）
 * [共同制作エディタ_v3111β](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=62)
 * [v3111β_パッチ2](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=81)
+* [コモンパレット](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=87)
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
 
