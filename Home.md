@@ -1,7 +1,7 @@
 # 共同制作3
 現在進行中の共同制作、「ヤシーユと平和のクリアボール」です。
 ## 最新情報
-* 2020/6/10　パッチが完成しました。
+* 2020/6/15～6/16　ソリッドがエディターを編集しています。
 
 ![](https://github.com/soriddo-liquid/patch_kyoudou3/blob/master/bmp/Title.bmp)
 
