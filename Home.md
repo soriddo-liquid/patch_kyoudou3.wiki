@@ -23,7 +23,7 @@
 [**W10ステージ募集ページ**](https://github.com/soriddo-liquid/patch_kyoudou3/wiki/stageSummary)
 
 ## 締め切り
-ステージ投稿・金ジェムともに7/31までです。
+[「締め切り」ページ](https://github.com/soriddo-liquid/patch_kyoudou3/wiki/due-date)を見てください。
 ## 注意点
 * コモンパレットは編集禁止です。独自でキャラを作りたい場合、ステージパレットにてお願いします。ただ、有用なシステムやギミックはバージョンアップの際に予告なく追加されることがあります。ご了承ください。
 * 金ジェムの配置期限は7/31までです。
