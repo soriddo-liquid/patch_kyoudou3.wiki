@@ -30,4 +30,4 @@
 * 画像の追加などもデータベースを変更する必要があるため、控えてください。
 
 ## 連絡先など
-* 相談・報告：[New勝手に日記BBS](http://hiyokko.sakura.ne.jp/patio/patio.cgi?read=198&ukey=0)
+* 相談・報告：[New勝手に日記BBS「共同開発スレッド作品3について 」](http://hiyokko.sakura.ne.jp/patio/patio.cgi?read=198&ukey=0)
