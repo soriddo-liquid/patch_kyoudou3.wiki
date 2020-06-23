@@ -1,7 +1,7 @@
 # 共同制作3
 現在進行中の共同制作、「ヤシーユと平和のクリアボール」です。
 ## 最新情報
-* 2020/6/21 パッチ2が公開されました。
+* 2020/6/22 パッチ3が公開されました。
 
 ![](https://github.com/soriddo-liquid/patch_kyoudou3/blob/master/bmp/Title.bmp)
 
@@ -13,7 +13,7 @@
 
 ### 最新版（パッチがある場合、導入が必須です）
 * [共同制作エディタ_v3112β](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=104)
-* [v3112β_パッチ２](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=115)
+* [v3112β_パッチ3](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=118)
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
 
