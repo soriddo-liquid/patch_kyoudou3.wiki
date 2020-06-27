@@ -2,6 +2,7 @@
 現在進行中の共同制作、「ヤシーユと平和のクリアボール」です。
 ## 最新情報
 * 2020/6/22 パッチ3が公開されました。
+W9まで新システムが導入され次第（おそらく次のパッチ）、バージョンアップの作業に取り掛かる予定です。
 
 ![](https://github.com/soriddo-liquid/patch_kyoudou3/blob/master/bmp/Title.bmp)
 
