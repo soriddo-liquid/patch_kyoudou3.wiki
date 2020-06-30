@@ -13,8 +13,8 @@
 * [共同制作エディタ_v3109](https://drive.google.com/file/d/1PxNolMx1g3K13pjHFDKk4tQzZyP6XzDZ/view?usp=sharing)
 
 ### 最新版（パッチがある場合、導入が必須です）
-* [共同制作エディタ_v3112β](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=104)
-* [v3112β_パッチ4](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=138)
+* [共同制作エディタ_v3115](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=142)
+（ある程度検証したら安定版にします。）
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
 
