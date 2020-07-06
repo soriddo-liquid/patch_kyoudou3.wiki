@@ -2,6 +2,7 @@
 現在進行中の共同制作、「ヤシーユと平和のクリアボール」です。
 ## 最新情報
 * 2020/6/29 エディターv3115が公開されました。
+* 2020/7/3　v3115パッチが公開されました。
 
 ![](https://github.com/soriddo-liquid/patch_kyoudou3/blob/master/bmp/Title.bmp)
 
