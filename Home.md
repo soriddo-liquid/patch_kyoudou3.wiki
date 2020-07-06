@@ -13,6 +13,7 @@
 
 ### 最新版（パッチがある場合、導入が必須です）
 * [共同制作エディタ_v3115](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=142)
+* [v3115_パッチ](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=143)
 （ある程度検証したら安定版にします。）
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
