@@ -12,8 +12,7 @@
 * [共同制作エディタ_v3116](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=154)
 
 ### 最新版（パッチがある場合、導入が必須です）
-* [v3116_パッチ（金ジェム城関連が追加）](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=163)
-
+* YAKUさんがパッチ１の制作を予定しています。
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
 
