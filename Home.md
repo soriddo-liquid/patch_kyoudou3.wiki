@@ -12,7 +12,7 @@
 * [共同制作エディタ_v3116](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=154)
 
 ### 最新版（パッチがある場合、導入が必須です）
-* 安定版と同じです。
+* [v3116_パッチ（金ジェム城関連が追加）](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=163)
 
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
