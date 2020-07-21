@@ -14,7 +14,9 @@
 
 ### 最新版（パッチがある場合、導入が必須です）
 * [共同制作エディタ_v3117](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=177)
-* [v3117_パッチ1](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=179)
+* [v3117_パッチ2（パッチ1同梱）](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=183)
+
+※金ジェム城に赴きデバッグ用スイッチを押して頂くようお願い致します。
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
 
