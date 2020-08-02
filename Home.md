@@ -22,11 +22,6 @@
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
 
-## 参加要件
-**W10限定ですが、他に参加していただける方を募集しています～！(7/31まで)**
-
-[**W10ステージ募集ページ**](https://github.com/soriddo-liquid/patch_kyoudou3/wiki/stageSummary)
-
 ## 締め切り
 [「締め切り」ページ](https://github.com/soriddo-liquid/patch_kyoudou3/wiki/due-date)を見てください。
 ## 注意点
