@@ -1,6 +1,7 @@
 # 共同制作3
 現在進行中の共同制作、「ヤシーユと平和のクリアボール」です。
 ## 最新情報
+* 2020/8/19 v3120が公開。
 * 2020/8/17 v3119_パッチ1が公開。
 * 2020/8/16 v3119が公開。
 * 2020/8/1 **W10のステージの新規募集を終了しました。**
@@ -12,11 +13,10 @@
 最新のバージョンのみここでは表示します。
 数字をクリックするとダウンロード可能なページに移動します。
 ### 安定版
-* [共同制作エディタ_v3116](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=154)
+* [共同制作エディタ_v3120](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=264)
 
 ### 最新版（パッチがある場合、導入が必須です）
-* [共同制作エディタ_v3119](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=252)
-* [パッチ1](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=258)
+* [共同制作エディタ_v3120](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=264)
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
 
