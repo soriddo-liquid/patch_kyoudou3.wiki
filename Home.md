@@ -12,11 +12,10 @@
 ## ダウンロード
 最新のバージョンのみここでは表示します。
 数字をクリックするとダウンロード可能なページに移動します。
-### 安定版
-* [共同制作エディタ_v3120](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=264)
 
 ### 最新版（パッチがある場合、導入が必須です）
 * [共同制作エディタ_v3120](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=264)
+* [パッチ](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=282)
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
 
