@@ -1,6 +1,7 @@
 # 共同制作3
 現在進行中の共同制作、「ヤシーユと平和のクリアボール」です。
 ## 最新情報
+* 2020/8/24 v3120_パッチ2が公開。
 * 2020/8/22 v3120_パッチ1が公開。
 * 2020/8/19 v3120が公開。
 * 2020/8/17 v3119_パッチ1が公開。
@@ -16,7 +17,7 @@
 
 ### 最新版（パッチがある場合、導入が必須です）
 * [共同制作エディタ_v3120](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=264)
-* [パッチ](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=282)
+* [パッチ2](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=288)
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
 
