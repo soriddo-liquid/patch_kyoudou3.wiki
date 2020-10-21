@@ -18,7 +18,7 @@
 
 * [v3122_パッチ](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=344)
 
-※裏ボスが現在ステージ移行しない不具合がある
+**※現在、裏ボスがステージ移行しない不具合がある**
 
 ※パッチはそれぞれ独立しているので順番に入れていく必要はありません。
 
