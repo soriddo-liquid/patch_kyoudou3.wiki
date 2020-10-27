@@ -14,6 +14,9 @@
 数字をクリックするとダウンロード可能なページに移動します。
 
 ### 最新版（パッチがある場合、導入が必須です）
+* [完成版（最終確認ver0.990）](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=359)
+
+### 安定版（パッチがある場合、導入が必須です）
 * [共同制作エディタ_v3122](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=334)
 
 * [v3122_パッチ](http://hiyokko.sakura.ne.jp/fupbbs/bbs.cgi?fmes=__4&mes=v_res&page=1&filenum=265&trview=347)
